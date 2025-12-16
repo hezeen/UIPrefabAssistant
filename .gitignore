@@ -1,0 +1,67 @@
+# This .gitignore file should be placed at the root of your Unity project directory
+# 获取最新版本：https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+# 忽略Unity自动生成的文件夹
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 内存捕获文件，可能很大且包含敏感数据
+/[Mm]emoryCaptures/
+
+# 录制文件，可能体积很大
+/[Rr]ecordings/
+
+# 确保资源的.meta文件被跟踪（重要！）
+!/[Aa]ssets/**/*.meta
+
+# 忽略AssetStoreTools插件（按需取消注释）
+# /[Aa]ssets/AssetStoreTools*
+
+# 忽略JetBrains Rider编辑器插件自动生成的文件
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# 忽略IDE相关目录
+.vs/
+.gradle/
+
+# 忽略自动生成的解决方案和项目文件
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 忽略Unity崩溃报告文件
+sysinfo.txt
+
+# 忽略构建结果
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 忽略Crashlytics生成的文件
+crashlytics-build.properties
+
+# 忽略Addressables打包后的资产
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# 忽略临时生成的Android资源
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*

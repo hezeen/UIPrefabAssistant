@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b100a19db4aad34d8e65e5d6a0ba06f, type: 3}
+  m_Name: UIPrefabAssistantConfig
+  m_EditorClassIdentifier: 
+  _nodeTypeConfigs:
+  - Type: 0
+    DisplayName: 
+    Styles:
+    - StyleType: 1
+      Prefab: {fileID: 4654494738845753219, guid: a6f8d15c3389efe4e810bde20722839d, type: 3}
+      DisplayName: Empty
+      KeepPrefabReference: 0
+    ExtendedData: 
+  - Type: 1
+    DisplayName: 
+    Styles:
+    - StyleType: 1
+      Prefab: {fileID: 7899833007901162193, guid: 7b2bfc25408614343ab83f2fc69cc095, type: 3}
+      DisplayName: Img
+      KeepPrefabReference: 0
+    - StyleType: 2
+      Prefab: {fileID: 7899833007901162193, guid: 48ae7a3dd9e22584298c30997663b592, type: 3}
+      DisplayName: Rmg
+      KeepPrefabReference: 0
+    ExtendedData: 
+  - Type: 2
+    DisplayName: 
+    Styles:
+    - StyleType: 1
+      Prefab: {fileID: 4264268569527901247, guid: 7805f4dd87194594fab691c335fc77ea, type: 3}
+      DisplayName: Text1
+      KeepPrefabReference: 0
+    - StyleType: 2
+      Prefab: {fileID: 4264268569527901247, guid: 6797b86a30ab2f142987493601d2975c, type: 3}
+      DisplayName: Text2
+      KeepPrefabReference: 0
+    ExtendedData: 
+  - Type: 3
+    DisplayName: 
+    Styles:
+    - StyleType: 1
+      Prefab: {fileID: 4775410839974837926, guid: 32e8c187d57f5964d914092e0f306503, type: 3}
+      DisplayName: 
+      KeepPrefabReference: 1
+    - StyleType: 2
+      Prefab: {fileID: 4775410839974837926, guid: e45e615f322ba2f4ab0bac38fd78b171, type: 3}
+      DisplayName: 
+      KeepPrefabReference: 1
+    - StyleType: 3
+      Prefab: {fileID: 4775410839974837926, guid: ca8452d0b0d01ac4e807a6f47ae0ebc5, type: 3}
+      DisplayName: 
+      KeepPrefabReference: 1
+    ExtendedData: 
+  - Type: 4
+    DisplayName: 
+    Styles:
+    - StyleType: 1
+      Prefab: {fileID: 7049457435578224968, guid: c3c8a057d3671ba429e546dccdc6ed39, type: 3}
+      DisplayName: Horizontal
+      KeepPrefabReference: 0
+    - StyleType: 2
+      Prefab: {fileID: 7958582352942866954, guid: c33b71a072164b349bda597855923cdf, type: 3}
+      DisplayName: Vertical
+      KeepPrefabReference: 0
+    ExtendedData: 
+  _defaultPrefabFolder: Assets/Prefabs/UINodes/
+  _nodeNamePrefix: n
